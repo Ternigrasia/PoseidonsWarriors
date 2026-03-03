@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue id="6af0-a030-f5fc-2d23" name="Carthaginians (First Punic War)" revision="1" battleScribeVersion="2.03" authorName="Jono Firth" library="false" gameSystemId="73ba-cd26-ec87-7481" gameSystemRevision="1" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <entryLinks>
+    <entryLink id="9ccc-c72c-ceb2-943c" name="Admiral" hidden="false" collective="false" import="true" targetId="4e5d-4aa4-7036-9a12" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="214d-eb52-1289-0394" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="030e-433a-3167-2293" name="Commander" hidden="false" collective="false" import="true" targetId="e336-9f9f-6778-4dc7" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ac8b-7511-5ea2-e16b" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="0d62-8718-f211-ff02" name="Squadron Hero" hidden="false" collective="false" import="true" targetId="908e-20eb-9f48-9fd9" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6484-f252-e25d-ccf6" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="a9f0-60bc-3b2e-134c" name="Six Squadron" hidden="false" collective="false" import="true" targetId="2c84-2cc4-c9ca-25ce" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="61cd-615b-03b1-3190" type="greaterThan"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4528-4241-f1e9-e2e4" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="fbb8-699f-c2a0-99f1" name="Seven Squadron" hidden="false" collective="false" import="true" targetId="61cd-615b-03b1-3190" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="hidden" value="true">
+          <conditions>
+            <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c84-2cc4-c9ca-25ce" type="greaterThan"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bc90-177c-d704-367d" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="d62c-7d7a-508a-c141" name="Fast Quinquireme Squadron" hidden="false" collective="false" import="true" targetId="dc27-f39f-d341-ad27" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f6f5-c869-782c-641c" type="min"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="0c9c-0ee7-4730-fcbd" name="Elite Crew" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3170-3414-4f8c-5a69" type="max"/>
+            <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="9968-7412-3dfd-16fc" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="2483-2c58-662e-3413" name="Elite Crew" hidden="false" targetId="41f0-96ce-d8e3-b310" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="30.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="6d24-bcaf-0856-7f51" name="Fast Quadrireme Squadron" hidden="false" collective="false" import="true" targetId="7a4b-834c-f02f-3732" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e7d5-8127-71f2-b8f5" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="ca1e-c1c1-4edc-9fe4" name="Fast Trireme Squadron" hidden="false" collective="false" import="true" targetId="2578-0635-5852-31a6" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c895-9c2a-a743-42f3" type="max"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="6d00-e707-3834-420d" name="Elite Marines" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6c75-9715-49a0-4ff7" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="6780-750e-7c8d-2808" name="Elite Marines" hidden="false" targetId="5194-2bc8-9e5c-179b" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="50.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+  </entryLinks>
+</catalogue>

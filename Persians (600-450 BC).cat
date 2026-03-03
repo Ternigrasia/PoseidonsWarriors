@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue id="7222-7a1f-8abc-e0a5" name="Persians (600-450 BC)" revision="1" battleScribeVersion="2.03" authorName="Jono Firth" library="false" gameSystemId="73ba-cd26-ec87-7481" gameSystemRevision="1" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <entryLinks>
+    <entryLink id="724f-29ed-1104-7ada" name="Admiral" hidden="false" collective="false" import="true" targetId="4e5d-4aa4-7036-9a12" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4a74-45b3-d8b9-5340" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="076d-397f-3009-6515" name="Commander" hidden="false" collective="false" import="true" targetId="e336-9f9f-6778-4dc7" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="68c7-bcb1-df3d-e758" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="aacd-28af-7f4a-915b" name="Squadron Hero" hidden="false" collective="false" import="true" targetId="908e-20eb-9f48-9fd9" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a653-d010-cb20-0c6e" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="a47f-2a1e-27ca-7c63" name="Slow Trireme Squadron" hidden="false" collective="false" import="true" targetId="3d21-d856-15d5-b636" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="name" value="Ionian Slow Trireme Squadron"/>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9ae0-e6a4-ff33-ed3d" type="min"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="8b1d-fe25-774b-36ea" name="Fast Trireme Squadron" hidden="false" collective="false" import="true" targetId="2578-0635-5852-31a6" type="selectionEntry">
+      <modifiers>
+        <modifier type="set" field="name" value="Phoenecian, Cypriot and Egyptian Fast Trireme Squadron"/>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7cfc-e218-c99b-8877" type="min"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="0237-134d-e851-2102" name="Light Galley Squadron" hidden="false" collective="false" import="true" targetId="c723-7ca2-e98f-69ab" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b552-90b3-fb85-ae47" type="max"/>
+      </constraints>
+    </entryLink>
+  </entryLinks>
+</catalogue>

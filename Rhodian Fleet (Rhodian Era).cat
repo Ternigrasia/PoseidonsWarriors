@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue id="a2a4-c83b-e43f-277c" name="Rhodian Fleet (Rhodian Era)" revision="1" battleScribeVersion="2.03" authorName="Jono Firth" library="false" gameSystemId="73ba-cd26-ec87-7481" gameSystemRevision="1" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <categoryEntries>
+    <categoryEntry id="892a-9451-077b-2fa1" name="Fast Trireme or Trihemiola Squadron" hidden="false">
+      <constraints>
+        <constraint field="selections" scope="force" value="2.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="ed7e-8724-5e3f-bdd0" type="min"/>
+      </constraints>
+    </categoryEntry>
+  </categoryEntries>
+  <entryLinks>
+    <entryLink id="0d2f-debd-3fb8-68fe" name="Admiral" hidden="false" collective="false" import="true" targetId="4e5d-4aa4-7036-9a12" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a086-ab27-a858-cc7b" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="70f4-e6e4-8d3e-92f4" name="Commander" hidden="false" collective="false" import="true" targetId="e336-9f9f-6778-4dc7" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0544-4950-75fb-12b5" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="1872-db53-b85d-c8e3" name="Squadron Hero" hidden="false" collective="false" import="true" targetId="908e-20eb-9f48-9fd9" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7218-d282-b441-6cf7" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="21eb-cc1a-e7c3-63b8" name="Fast Quadrireme Squadron" hidden="false" collective="false" import="true" targetId="7a4b-834c-f02f-3732" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2ff7-9029-9216-87a7" type="min"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="adec-fb6c-5fb1-ee2d" name="Elite Crew (Rhodian Dip)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="95ee-3566-6a58-18da" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="5d2f-5027-c097-7136" name="Elite Crew" hidden="false" targetId="41f0-96ce-d8e3-b310" type="rule"/>
+            <infoLink id="ec9b-ea5e-5d0e-69f2" name="Rhodian Dip" hidden="false" targetId="d92e-1ed4-4125-b3c7" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="45.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6bf7-72de-8c8c-a292" name="Rhodian Firepots" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="148b-7921-f4d2-c040" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="5d94-a5d9-b1dc-3f78" name="Rhodian Fire Pots" hidden="false" targetId="d1f4-08c0-9360-efcb" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="30.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="3d4c-8c7e-9937-3e91" name="Fast Trireme Squadron" hidden="false" collective="false" import="true" targetId="2578-0635-5852-31a6" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="5b65-f9cf-b97a-e85a" name="Fast Trireme or Trihemiola Squadron" hidden="false" targetId="892a-9451-077b-2fa1" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="cc09-8f34-922f-1187" name="Elite Crew (Rhodian Dip)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2e9e-ce4c-622e-b96a" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="cd5b-1b22-d94b-229f" name="Elite Crew" hidden="false" targetId="41f0-96ce-d8e3-b310" type="rule"/>
+            <infoLink id="d858-a5a3-ac2e-fa9b" name="Rhodian Dip" hidden="false" targetId="d92e-1ed4-4125-b3c7" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="75.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="123e-e0f3-741c-3234" name="Rhodian Firepots" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8f06-b6ab-f137-c45f" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="46c8-64ed-d5ad-7145" name="Rhodian Fire Pots" hidden="false" targetId="d1f4-08c0-9360-efcb" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="30.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="5052-ae52-9d2f-69c7" name="Trihemiola Squadron" hidden="false" collective="false" import="true" targetId="f4c6-1aa6-26f8-cede" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="06d5-ccbe-0968-3c43" name="Fast Trireme or Trihemiola Squadron" hidden="false" targetId="892a-9451-077b-2fa1" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="3a92-41a5-bde2-1201" name="Elite Crew (Rhodian Dip)" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a30f-16aa-0945-127c" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="32e9-7a09-2fae-415b" name="Elite Crew" hidden="false" targetId="41f0-96ce-d8e3-b310" type="rule"/>
+            <infoLink id="1cbe-6914-c415-4150" name="Rhodian Dip" hidden="false" targetId="d92e-1ed4-4125-b3c7" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="75.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="054f-d552-f632-6e1d" name="Rhodian Firepots" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d184-1f33-a5ab-3fe0" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="ca86-ed8c-8242-351e" name="Rhodian Fire Pots" hidden="false" targetId="d1f4-08c0-9360-efcb" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="30.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="e247-d975-ba0f-cd60" name="Light Galley Squadron" hidden="false" collective="false" import="true" targetId="c723-7ca2-e98f-69ab" type="selectionEntry"/>
+  </entryLinks>
+</catalogue>

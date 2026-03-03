@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue id="6f03-5468-325a-b48f" name="Imperial Alexandrian (350-320 BC)" revision="1" battleScribeVersion="2.03" authorName="Jono Firth" library="false" gameSystemId="73ba-cd26-ec87-7481" gameSystemRevision="1" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <entryLinks>
+    <entryLink id="f081-3d3b-a006-da98" name="Admiral" hidden="false" collective="false" import="true" targetId="4e5d-4aa4-7036-9a12" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c190-250b-d654-41c8" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="14cb-aa92-1eb3-da20" name="Commander" hidden="false" collective="false" import="true" targetId="e336-9f9f-6778-4dc7" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aa0b-68d8-4c06-ce45" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="07f8-6c68-f0b2-8e50" name="Squadron Hero" hidden="false" collective="false" import="true" targetId="908e-20eb-9f48-9fd9" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7c67-8b22-5ae7-f5a7" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="c657-9816-2ade-1815" name="Fast Quinquireme Squadron" hidden="false" collective="false" import="true" targetId="dc27-f39f-d341-ad27" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="eef0-d70b-ffe8-d7ea" type="max"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="390c-3bce-b198-a236" name="Elite Marines" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e93d-dbac-e46f-d449" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="f6a4-6ac0-7b9d-b7c7" name="Elite Marines" hidden="false" targetId="5194-2bc8-9e5c-179b" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="30.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="f837-c614-8d5e-5e23" name="Fast Quadrireme Squadron" hidden="false" collective="false" import="true" targetId="7a4b-834c-f02f-3732" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1da4-f67f-943d-3253" type="min"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="0023-09c6-be8e-ed9b" name="Fast Trireme Squadron" hidden="false" collective="false" import="true" targetId="2578-0635-5852-31a6" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="214f-cef1-7da0-e30f" type="min"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="161d-5ba1-f961-caef" name="Light Galley Squadron" hidden="false" collective="false" import="true" targetId="c723-7ca2-e98f-69ab" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7512-2153-61bb-6bbc" type="max"/>
+      </constraints>
+    </entryLink>
+  </entryLinks>
+</catalogue>

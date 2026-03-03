@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue id="5f45-161c-d707-f50b" name="Early Demetrian (315-306 BC)" revision="1" battleScribeVersion="2.03" authorName="Jono Firth" library="false" gameSystemId="73ba-cd26-ec87-7481" gameSystemRevision="1" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <categoryEntries>
+    <categoryEntry id="734f-d976-b839-7a53" name="Trireme Squadron" hidden="false">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="f1e4-4eca-0ec9-863c" type="min"/>
+      </constraints>
+    </categoryEntry>
+  </categoryEntries>
+  <entryLinks>
+    <entryLink id="ce2f-1acb-3b4c-0e86" name="Admiral" hidden="false" collective="false" import="true" targetId="4e5d-4aa4-7036-9a12" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e03c-7ccf-dc3d-919a" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="647e-6257-3848-4ad5" name="Commander" hidden="false" collective="false" import="true" targetId="e336-9f9f-6778-4dc7" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="86ce-cbf0-148e-25f2" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="c49a-c348-52f5-7fcd" name="Squadron Hero" hidden="false" collective="false" import="true" targetId="908e-20eb-9f48-9fd9" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3fcf-9acb-3c24-9f0c" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="e849-b622-6937-015b" name="Six Squadron" hidden="false" collective="false" import="true" targetId="2c84-2cc4-c9ca-25ce" type="selectionEntry">
+      <modifiers>
+        <modifier type="decrement" field="3d71-5cc3-79c9-62dc" value="1.0">
+          <repeats>
+            <repeat field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="61cd-615b-03b1-3190" repeats="1" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="5.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3d71-5cc3-79c9-62dc" type="max"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="6dc6-f560-f976-b6d8" name="Towers" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ccd3-8ff0-55d5-e06f" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="92a5-1bb9-4ab6-8e27" name="Towers" hidden="false" targetId="900e-65d8-130d-1222" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="10.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="cb69-f8b6-eb82-5c84" name="Artillery" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8751-e4b4-29af-c3bf" type="max"/>
+          </constraints>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="10.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6800-9962-0a46-55b9" name="Elite Artillerymen" hidden="false" collective="false" import="true" type="upgrade">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <conditions>
+                <condition field="selections" scope="force" value="0.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="61cd-615b-03b1-3190" type="greaterThan"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="eab5-cecc-d606-bfd7" type="max"/>
+            <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="8faa-69b1-6196-a8b3" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="ab3c-d0cb-7e79-aefb" name="Elite Artillerymen" hidden="false" targetId="8db9-95f0-b422-014b" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="5.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="59e8-6d93-6a8c-81fd" name="Seven Squadron" hidden="false" collective="false" import="true" targetId="61cd-615b-03b1-3190" type="selectionEntry">
+      <modifiers>
+        <modifier type="decrement" field="9d83-24bb-c528-d248" value="1.0">
+          <repeats>
+            <repeat field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c84-2cc4-c9ca-25ce" repeats="1" roundUp="false"/>
+          </repeats>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="5.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9d83-24bb-c528-d248" type="max"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="1ac4-24d7-5bd7-b819" name="Towers" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c8f8-efe1-d4ea-320b" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="44ad-cc58-0de8-9aec" name="Towers" hidden="false" targetId="900e-65d8-130d-1222" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="10.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="e538-181d-26a2-8056" name="Artillery" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f082-72c3-7cb5-c090" type="max"/>
+          </constraints>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="10.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="d6ab-110d-1e79-f646" name="Elite Artillerymen" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a42a-7462-be8f-6a31" type="max"/>
+            <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="b41e-6344-411b-8b38" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="52ca-6847-3e34-90bf" name="Elite Artillerymen" hidden="false" targetId="8db9-95f0-b422-014b" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="5.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="c4da-c0a5-36c5-40fd" name="Slow Quinquireme Squadron" hidden="false" collective="false" import="true" targetId="630d-eaa2-ffba-82c1" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9fbb-88e6-2d65-e87b" type="min"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="6343-7e84-4980-ca4d" name="1 Tower per Ship" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="81cd-4caa-8be4-e367" type="max"/>
+          </constraints>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="30.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="7532-ea7c-33d2-f4d6" name="1 Artillery per Ship" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="39dc-6784-9648-638c" type="max"/>
+          </constraints>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="30.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="ee8f-5611-59ee-0a95" name="Slow Trireme Squadron" hidden="false" collective="false" import="true" targetId="3d21-d856-15d5-b636" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="525c-83f2-4cb5-d57d" name="Trireme Squadron" hidden="false" targetId="734f-d976-b839-7a53" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="80df-109a-5926-2a01" name="Fast Trireme Squadron" hidden="false" collective="false" import="true" targetId="2578-0635-5852-31a6" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="9e68-04a8-56cb-ede8" name="Trireme Squadron" hidden="false" targetId="734f-d976-b839-7a53" primary="false"/>
+      </categoryLinks>
+    </entryLink>
+  </entryLinks>
+</catalogue>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue id="8093-e281-5c0a-6f32" name="Spartans, Syracusans, Thebans &amp; Peloponnesian League (450-400 BC)" revision="1" battleScribeVersion="2.03" authorName="Jono Firth" library="false" gameSystemId="73ba-cd26-ec87-7481" gameSystemRevision="1" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <entryLinks>
+    <entryLink id="8e4a-14e4-6fad-eec8" name="Admiral" hidden="false" collective="false" import="true" targetId="4e5d-4aa4-7036-9a12" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4f73-af06-2bda-b19f" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="7080-d6d8-2d89-0339" name="Commander" hidden="false" collective="false" import="true" targetId="e336-9f9f-6778-4dc7" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="be6a-c6c4-5081-738a" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="5e50-ff2e-5447-ae58" name="Squadron Hero" hidden="false" collective="false" import="true" targetId="908e-20eb-9f48-9fd9" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="cdce-7b42-353d-87b8" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="0b62-f8b7-cc8d-2f18" name="Slow Trireme Squadron" hidden="false" collective="false" import="true" targetId="3d21-d856-15d5-b636" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6917-b47d-89b3-f5c0" type="min"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="a6f4-b938-6ef6-566c" name="Spartan Hoplites" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8ac8-ce44-a4e0-72f2" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="c801-c307-5a3e-600e" name="Elite Marines" hidden="false" targetId="5194-2bc8-9e5c-179b" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="50.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="7896-b0f9-8489-bfa1" name="Syracusan Squadron" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f7eb-8ae3-da0d-144a" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="b64b-0829-da00-375a" name="Syracusan Reinforced Bows" hidden="false" targetId="f074-cd1e-4b1e-fb96" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="50.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="af1e-832d-594f-9106" name="Light Galley Squadron" hidden="false" collective="false" import="true" targetId="c723-7ca2-e98f-69ab" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ea0d-80e0-2b32-5bfb" type="max"/>
+      </constraints>
+    </entryLink>
+  </entryLinks>
+</catalogue>

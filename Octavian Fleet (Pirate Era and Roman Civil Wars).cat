@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue id="4211-8208-a0b0-b549" name="Octavian Fleet (Pirate Era and Roman Civil Wars)" revision="1" battleScribeVersion="2.03" authorName="Jono Firth" library="false" gameSystemId="73ba-cd26-ec87-7481" gameSystemRevision="1" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <entryLinks>
+    <entryLink id="8351-9cad-267b-a1c0" name="Admiral" hidden="false" collective="false" import="true" targetId="4e5d-4aa4-7036-9a12" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4264-3e57-6c12-f547" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="458e-23f2-b969-f614" name="Commander" hidden="false" collective="false" import="true" targetId="e336-9f9f-6778-4dc7" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="04aa-d175-e76b-7a2a" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="e5ba-a88c-0020-383f" name="Squadron Hero" hidden="false" collective="false" import="true" targetId="908e-20eb-9f48-9fd9" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ae4a-5863-650d-2420" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="d2eb-f73f-161f-2104" name="Six Squadron" hidden="false" collective="false" import="true" targetId="2c84-2cc4-c9ca-25ce" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ff4c-e24e-12cd-6a97" type="max"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="4acd-2d2e-0066-c696" name="Towers" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0ad5-e10c-396b-35f9" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="966f-a58f-4502-2328" name="Towers" hidden="false" targetId="900e-65d8-130d-1222" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="10.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="d962-3b97-f135-33d9" name="Artillery" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="90df-b6a0-08c1-05ef" type="max"/>
+          </constraints>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="10.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="18f3-99c4-11c5-459d" name="Harpax" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="73ec-701e-85e2-d57f" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="27bf-adea-7fbe-3088" name="Harpax" hidden="false" targetId="a4da-2bc8-fc3e-925d" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="10.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="b230-c0a3-79be-1a02" name="Slow Quinquireme Squadron" hidden="false" collective="false" import="true" targetId="630d-eaa2-ffba-82c1" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="259d-3ebc-850d-c3fe" type="min"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="0f72-a721-ca28-6b2a" name="1 Tower per Ship" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bfc9-1e2a-ee11-2977" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="91e6-ffd2-ead3-5da6" name="Towers" hidden="false" targetId="900e-65d8-130d-1222" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="30.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="f0f3-a948-ce57-55a2" name="1 Artillery per Ship" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="03f0-e8b4-7a56-432a" type="max"/>
+          </constraints>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="30.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="2742-44aa-3d8a-6a8d" name="Harpax" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="de2c-ec26-278b-8bb1" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="72b9-f79d-a838-ab5c" name="Harpax" hidden="false" targetId="a4da-2bc8-fc3e-925d" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="20.0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="93c8-82d1-1f3e-1ef7" name="Elite Marines" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6ef1-90ef-daea-6545" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="d35c-182c-eca4-539b" name="Elite Marines" hidden="false" targetId="5194-2bc8-9e5c-179b" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="60.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="2b8f-ab37-9809-2edb" name="Fast Quinquireme Squadron" hidden="false" collective="false" import="true" targetId="dc27-f39f-d341-ad27" type="selectionEntry">
+      <selectionEntries>
+        <selectionEntry id="a504-5826-6dca-bf0e" name="Elite Marines" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="21c1-a596-4c5e-c9ed" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="eeec-be02-1dcb-b462" name="Elite Marines" hidden="false" targetId="5194-2bc8-9e5c-179b" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="30.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="9b4a-5681-1b36-3adc" name="Fast Quadrireme Squadron" hidden="false" collective="false" import="true" targetId="7a4b-834c-f02f-3732" type="selectionEntry"/>
+    <entryLink id="13e1-258f-5388-99e1" name="Slow Trireme Squadron" hidden="false" collective="false" import="true" targetId="3d21-d856-15d5-b636" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="afb0-8666-3840-ef6f" type="min"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="86e5-8e92-f80b-46db" name="Light Galley Squadron" hidden="false" collective="false" import="true" targetId="c723-7ca2-e98f-69ab" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0086-d1e2-a6fd-3e30" type="min"/>
+      </constraints>
+    </entryLink>
+  </entryLinks>
+</catalogue>

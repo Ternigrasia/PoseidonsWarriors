@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue id="3f9a-3a56-b012-dd2d" name="Athenian Alliance (450-400 BC)" revision="1" battleScribeVersion="2.03" authorName="Jono Firth" library="false" gameSystemId="73ba-cd26-ec87-7481" gameSystemRevision="1" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <entryLinks>
+    <entryLink id="2a6e-c30b-8f44-4ac3" name="Admiral" hidden="false" collective="false" import="true" targetId="4e5d-4aa4-7036-9a12" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0fcf-7e8f-a56e-f203" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="79a6-722a-44d3-8f37" name="Commander" hidden="false" collective="false" import="true" targetId="e336-9f9f-6778-4dc7" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="16a4-e8c3-2959-8062" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="bb20-e444-73f7-157e" name="Squadron Hero" hidden="false" collective="false" import="true" targetId="908e-20eb-9f48-9fd9" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2c5a-76ba-c09e-719b" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="ba75-ac40-9d42-5305" name="Fast Trireme Squadron" hidden="false" collective="false" import="true" targetId="2578-0635-5852-31a6" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1d82-cd18-5f46-39fc" type="min"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="d274-efd8-4c88-d161" name="Elite Crew" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5142-fc8f-3d7b-8d31" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="6694-7f60-5fc2-d3dd" name="Elite Crew" hidden="false" targetId="41f0-96ce-d8e3-b310" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="50.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="0529-89cd-1367-fbd4" name="Light Galley Squadron" hidden="false" collective="false" import="true" targetId="c723-7ca2-e98f-69ab" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4e0a-a993-21eb-024d" type="max"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="e6aa-e17d-cc8e-4d91" name="Elite Crew" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="09b6-ff44-9063-8807" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="e6c8-80d4-915e-bc73" name="Elite Crew" hidden="false" targetId="41f0-96ce-d8e3-b310" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="50.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+  </entryLinks>
+</catalogue>

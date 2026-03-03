@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<catalogue id="6578-d828-43fb-9013" name="Pirate Fleet (Pirate Era)" revision="1" battleScribeVersion="2.03" authorName="Jono Firth" library="false" gameSystemId="73ba-cd26-ec87-7481" gameSystemRevision="1" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+  <categoryEntries>
+    <categoryEntry id="bf0c-5bf9-6ba1-50d0" name="Fast Trireme or Trihemiola Squadron" hidden="false">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="bf41-d903-d65b-456e" type="min"/>
+      </constraints>
+    </categoryEntry>
+  </categoryEntries>
+  <entryLinks>
+    <entryLink id="e827-58cd-53da-6a62" name="Admiral" hidden="false" collective="false" import="true" targetId="4e5d-4aa4-7036-9a12" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9738-a6bf-cd03-fc28" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="a89b-daf8-cbd4-4ceb" name="Commander" hidden="false" collective="false" import="true" targetId="e336-9f9f-6778-4dc7" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c4c9-64d6-a1ae-b299" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="9f57-10e3-6be1-ceb1" name="Squadron Hero" hidden="false" collective="false" import="true" targetId="908e-20eb-9f48-9fd9" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dc90-6fb3-5019-ec9f" type="max"/>
+      </constraints>
+    </entryLink>
+    <entryLink id="9bdc-7a02-3d09-a8fb" name="Fast Quinquireme Squadron" hidden="false" collective="false" import="true" targetId="dc27-f39f-d341-ad27" type="selectionEntry">
+      <selectionEntries>
+        <selectionEntry id="4ef1-0106-f7c3-7046" name="Elite Crew" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="26bb-0c2d-561d-080f" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="5452-0733-0ad2-f80d" name="Elite Crew" hidden="false" targetId="41f0-96ce-d8e3-b310" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="30.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="af17-978f-3af6-1fa7" name="Fast Quadrireme Squadron" hidden="false" collective="false" import="true" targetId="7a4b-834c-f02f-3732" type="selectionEntry">
+      <selectionEntries>
+        <selectionEntry id="4ccc-0ed2-fc44-f7cb" name="Elite Crew" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0df8-e2bb-c2a6-2f4d" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="a3ed-fbf7-f7cc-496f" name="Elite Crew" hidden="false" targetId="41f0-96ce-d8e3-b310" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="30.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="ce97-f843-3edc-b856" name="Fast Trireme Squadron" hidden="false" collective="false" import="true" targetId="2578-0635-5852-31a6" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="0649-7190-ddfa-4c51" name="Fast Trireme or Trihemiola Squadron" hidden="false" targetId="bf0c-5bf9-6ba1-50d0" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="e298-3017-209f-ac03" name="Elite Crew" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e4b9-bb99-a565-c2be" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="a13b-3b60-16ee-8d96" name="Elite Crew" hidden="false" targetId="41f0-96ce-d8e3-b310" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="50.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="6773-b7d9-646e-11de" name="Trihemiola Squadron" hidden="false" collective="false" import="true" targetId="f4c6-1aa6-26f8-cede" type="selectionEntry">
+      <categoryLinks>
+        <categoryLink id="9be1-5050-1295-4ef3" name="Fast Trireme or Trihemiola Squadron" hidden="false" targetId="bf0c-5bf9-6ba1-50d0" primary="false"/>
+      </categoryLinks>
+      <selectionEntries>
+        <selectionEntry id="e42f-4d3c-5968-96a8" name="Elite Crew" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0ff0-9b61-6808-b45d" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="9ea5-4d37-471f-204b" name="Elite Crew" hidden="false" targetId="41f0-96ce-d8e3-b310" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="50.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+    <entryLink id="dcd8-defc-c404-9e07" name="Light Galley Squadron" hidden="false" collective="false" import="true" targetId="c723-7ca2-e98f-69ab" type="selectionEntry">
+      <constraints>
+        <constraint field="selections" scope="force" value="2.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b02d-fd19-abd3-ad69" type="min"/>
+      </constraints>
+      <selectionEntries>
+        <selectionEntry id="3475-07bc-7039-21d5" name="Elite Crew" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1.0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ae8b-ed18-3a34-df04" type="max"/>
+          </constraints>
+          <infoLinks>
+            <infoLink id="8298-6de9-336c-9fa1" name="Lembi Pirate Crew" hidden="false" targetId="41f0-96ce-d8e3-b310" type="rule"/>
+          </infoLinks>
+          <costs>
+            <cost name=" Points" typeId="20c0-8816-e5bc-8cd5" value="30.0"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
+    </entryLink>
+  </entryLinks>
+</catalogue>
